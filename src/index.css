@@ -160,22 +160,31 @@ button {
 }
 
 .brand-stamp {
-  width: 40px;
-  height: 40px;
+  width: 44px;
+  height: 44px;
   border-radius: 12px;
   background: var(--emerald);
   color: #f8f4ec;
   display: grid;
   place-items: center;
   position: relative;
-  border: 1.5px dashed rgba(248, 244, 236, 0.45);
+  overflow: hidden;
+  border: 1.5px solid var(--emerald-border);
   box-shadow: 0 4px 12px rgba(23, 76, 62, 0.24);
   flex-shrink: 0;
-  transition: transform 0.2s ease;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.brand-logo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
 }
 
 .brand-btn:hover .brand-stamp {
-  transform: rotate(-4deg) scale(1.04);
+  transform: rotate(-3deg) scale(1.05);
+  box-shadow: 0 6px 16px rgba(23, 76, 62, 0.3);
 }
 
 .brand-stamp-dot {

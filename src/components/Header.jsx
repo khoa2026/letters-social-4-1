@@ -1,5 +1,7 @@
 import Avatar from "./Avatar";
-import { IconEnvelope, IconMoon, IconSearch, IconSun } from "./Icons";
+import { IconMoon, IconSearch, IconSun } from "./Icons";
+
+const LOGO_URL = `${import.meta.env.BASE_URL}images/logo-letters.jpg`;
 
 function Header({
   searchQuery,
@@ -20,8 +22,11 @@ function Header({
           aria-label="Về trang chủ Letters Social Mini"
         >
           <span className="brand-stamp">
-            <IconEnvelope size={19} />
-            <span className="brand-stamp-dot" />
+            <img
+              src={LOGO_URL}
+              alt="Logo Letters Social Mini"
+              className="brand-logo-img"
+            />
           </span>
           <span className="brand-wordmark">
             <span className="brand-name">Letters</span>
