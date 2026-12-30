@@ -28,13 +28,13 @@ export const PRESET_IMAGES = [
 ];
 
 export const PRESET_LOCATIONS = [
-  { key: "vung-tau", name: "Vũng Tàu", lng: 107.0843, lat: 10.346 },
-  { key: "hcm", name: "TP. Hồ Chí Minh", lng: 106.7009, lat: 10.7769 },
-  { key: "da-lat", name: "Đà Lạt", lng: 108.4583, lat: 11.9404 },
-  { key: "ha-noi", name: "Hà Nội", lng: 105.8542, lat: 21.0285 },
-  { key: "da-nang", name: "Đà Nẵng", lng: 108.2022, lat: 16.0544 },
-  { key: "nha-trang", name: "Nha Trang", lng: 109.1967, lat: 12.2388 },
-  { key: "can-tho", name: "Cần Thơ", lng: 105.7851, lat: 10.0452 },
+  { key: "vung-tau", name: "Vũng Tàu", lng: 107.0843, lat: 10.346, zoom: 13 },
+  { key: "hcm", name: "TP. Hồ Chí Minh", lng: 106.7009, lat: 10.7769, zoom: 13 },
+  { key: "da-lat", name: "Đà Lạt", lng: 108.4583, lat: 11.9404, zoom: 13 },
+  { key: "ha-noi", name: "Hà Nội", lng: 105.8542, lat: 21.0285, zoom: 13 },
+  { key: "da-nang", name: "Đà Nẵng", lng: 108.227, lat: 16.061, zoom: 13 },
+  { key: "nha-trang", name: "Nha Trang", lng: 109.1967, lat: 12.2388, zoom: 13 },
+  { key: "can-tho", name: "Cần Thơ", lng: 105.7882, lat: 10.0342, zoom: 13 },
 ];
 
 export const FEATURE_HIGHLIGHTS = [

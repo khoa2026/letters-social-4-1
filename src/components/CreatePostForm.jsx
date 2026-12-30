@@ -62,6 +62,7 @@ function CreatePostForm({
         name: preset.name,
         lng: preset.lng,
         lat: preset.lat,
+        zoom: preset.zoom || 13,
       });
       setShowLocationPicker(false);
     }
@@ -108,6 +109,7 @@ function CreatePostForm({
           lng: attachedLocation.lng,
           lat: attachedLocation.lat,
           name: sanitizeText(attachedLocation.name || ""),
+          zoom: attachedLocation.zoom || 15,
         }
       : null;
 
@@ -261,8 +263,9 @@ function CreatePostForm({
           {showLocationPicker && (
             <div className="form-location-picker">
               <p className="form-location-hint">
-                Gõ tên địa điểm (vd: Vũng Tàu, Bãi Sau...) hoặc nhấn trực tiếp
-                lên bản đồ để ghim vị trí cho bài viết.
+                Gõ địa chỉ/địa điểm tại Việt Nam (vd: Bãi Sau Vũng Tàu, Chợ Bến
+                Thành...), bấm nút định vị GPS hoặc nhấn/kéo ghim đỏ trực tiếp
+                trên bản đồ.
               </p>
               <MapView
                 compact

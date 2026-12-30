@@ -13,6 +13,8 @@ function PostLocationMap({ location }) {
   const lng = location?.lng;
   const lat = location?.lat;
   const locationName = location?.name || "";
+  const locationZoom =
+    typeof location?.zoom === "number" ? location.zoom : 14;
 
   useEffect(() => {
     if (
@@ -30,7 +32,8 @@ function PostLocationMap({ location }) {
       container: containerRef.current,
       style: "mapbox://styles/mapbox/streets-v12",
       center: coords,
-      zoom: 12,
+      zoom: locationZoom,
+      language: "vi",
       scrollZoom: false,
     });
     mapRef.current = map;
@@ -49,13 +52,28 @@ function PostLocationMap({ location }) {
     }
     markerRef.current = marker;
 
+    function handleLoad() {
+      map.resize();
+    }
+    map.on("load", handleLoad);
+
+    let resizeObserver = null;
+    if (typeof ResizeObserver !== "undefined") {
+      resizeObserver = new ResizeObserver(() => {
+        map.resize();
+      });
+      resizeObserver.observe(containerRef.current);
+    }
+
     return () => {
+      resizeObserver?.disconnect();
+      map.off("load", handleLoad);
       marker.remove();
       map.remove();
       mapRef.current = null;
       markerRef.current = null;
     };
-  }, [token, lng, lat, locationName]);
+  }, [token, lng, lat, locationName, locationZoom]);
 
   if (!token) {
     return (

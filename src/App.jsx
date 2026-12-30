@@ -166,6 +166,7 @@ function App() {
       lng: selectedLocation.lng,
       lat: selectedLocation.lat,
       name: selectedLocation.name || "",
+      zoom: selectedLocation.zoom || 15,
     });
     setShowForm(true);
     setActiveNav("feed");

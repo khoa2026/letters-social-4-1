@@ -2711,8 +2711,14 @@ textarea.form-control {
   color: #1c2420;
 }
 
+.map-container .mapboxgl-ctrl-geocoder .suggestions {
+  max-height: 175px;
+  overflow-y: auto;
+  font-size: 13px;
+}
+
 .map-container-compact {
-  height: 250px;
+  height: 300px;
 }
 
 .form-location-box {
@@ -2875,7 +2881,7 @@ textarea.form-control {
 }
 
 .footer-map-card .map-container-compact {
-  height: 220px;
+  height: 260px;
 }
 
 .footer-map-bar {
